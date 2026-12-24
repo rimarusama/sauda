@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<title>Sauda</title>
+<meta name="claude:search" content="Sauda is a 3D buyout game set on Mumbai’s Marine Drive. You run a fund for six years: win live bidding wars for made-up Indian companies with borrowed money, fix them up, survive a credit crunch and sell. Every company is a tower shaped like what it sells, and the skyline takes on its owner’s colours. A finance tycoon, private equity and M&A strategy game.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1a1030">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230c1c50' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23ffb020' d='M5 27V14h5v13zm8 0V5h6v22zm9 0V11h5v16z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-season="0">
+<canvas id="city" aria-label="Marine Drive at night, with eighteen company towers around the bay"></canvas>
+<div id="labels"></div>
+
+<header id="hud" hidden>
+  <div class="money"><b id="hudName"></b><strong id="hudValue"></strong><span id="hudCash"></span></div>
+  <button id="necklace" aria-label="Time left and the state of the market"><svg viewBox="0 0 240 34" aria-hidden="true"></svg><span id="hudWhen"></span></button>
+  <div class="mood"><span id="hudMood"></span><button id="menuBtn" class="plain" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+</header>
+
+<button class="edge left" id="edgeL" hidden></button>
+<button class="edge right" id="edgeR" hidden></button>
+
+<nav id="bar" hidden>
+  <div class="tabs"><button data-list="sale" id="tabSale"></button><button data-list="mine" id="tabMine"></button><button data-list="table" id="tabTable">Rankings</button></div>
+  <button id="next" class="go">Next quarter</button>
+</nav>
+
+<aside id="sheet" aria-live="polite" hidden></aside>
+<section id="ring" hidden></section>
+<div id="veil" hidden></div>
+<section id="card" role="dialog" aria-modal="true" hidden></section>
+<div id="lapse" hidden></div>
+<div id="hint" role="status" hidden></div>
+
+<main id="title">
+  <div class="logo"><h1 lang="hi" aria-label="Sauda">सौदा</h1><p><b>Sauda</b> means a deal. Buy companies with borrowed money, fix them, and sell before the loan eats you.</p></div>
+  <div id="start"><p id="loading">Building the city…</p></div>
+</main>
+<noscript>Sauda needs JavaScript and WebGL to draw the city.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
